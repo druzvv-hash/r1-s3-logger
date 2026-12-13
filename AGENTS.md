@@ -1,3 +1,7 @@
+## 2026-12-13 | Engineering Gate v0.6
+
+Use the owner's installed `gll-engineering-gate` skill and its approved v0.6 R1 profile before making a readiness claim. Resolve policy and profiles from the approved Gate checkout. Record the Gate revision, criterion, DUT revision, configuration, raw hashes, independent reference and scope. Use `check` for daily work and `check --release` for admission. See [recording workflow](docs/uk/RECORDING.md).
+
 ## External project memory audit - 2026-10-23
 
 This is the durable technical memory for Astra/ChatGPT, not device storage.

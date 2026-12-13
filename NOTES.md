@@ -1,3 +1,7 @@
+## 2026-12-13 | Engineering Gate v0.6
+
+Owner-approved Gate v0.6 applies to R1 and CANBox claims; keep thresholds only in its canonical policy and profiles.
+
 ## 2026-10-23 — PowerBox now has its own R3 repository
 
 Canonical project: [GLL R3 PowerBox](https://github.com/druzvv-hash/r3-powerbox),

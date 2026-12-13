@@ -1,3 +1,7 @@
+## 2026-12-13 | Engineering Gate v0.6
+
+HOST TESTED: recording buffer (2), recording format (10), and linked recording (1) host tests passed. Physical write-fault cause and stable-firmware qualification remain open.
+
 ## 2026-10-23 — PowerBox now has its own R3 repository
 
 Canonical project: [GLL R3 PowerBox](https://github.com/druzvv-hash/r3-powerbox),
